@@ -1,0 +1,34 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js and Next.js
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private healthcare data
+uploads/
+private_data/
+patient_records/
+
+# Logs
+*.log
